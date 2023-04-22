@@ -1,5 +1,8 @@
 
 #  Strengthened PC Password
+
+![cs1](https://user-images.githubusercontent.com/124073549/233807634-68dc33c3-9364-498b-9ef3-a0d85ec3bd4c.png)
+
 Prior to starting the project, I had a generic
 4-digit password for my computer. It was
 likely that someone could guess and get in.
@@ -12,8 +15,11 @@ connection with me. All these measures
 taken were in order to increase the
 difficulty of someone getting access to my
 personal computer.
-![cs1](https://user-images.githubusercontent.com/124073549/233807634-68dc33c3-9364-498b-9ef3-a0d85ec3bd4c.png)
+
 # Added Biometric Authentication
+
+![cs3](https://user-images.githubusercontent.com/124073549/233807660-50cfcb5f-7e01-422a-aa3a-4e6bf11fc4a9.png)
+
 Besides the stronger password I added a
 Biometric Authentication. You need to
 enter the password correctly and have my
@@ -21,11 +27,13 @@ finger print to log into the computer. This
 makes it so the only way someone will have
 access is if they have my password and my
 finger print. This increases the difficulty.
-![cs3](https://user-images.githubusercontent.com/124073549/233807660-50cfcb5f-7e01-422a-aa3a-4e6bf11fc4a9.png)
+
 # File Password
+![cs3](https://user-images.githubusercontent.com/124073549/233807682-7a1af87f-93bb-44f7-9b8f-d87f6c9f40d7.png)
+
 If for some reason an unwanted user
 got access to my computer, they would need a separate password to open the
 file. This is use-full in case I leave my PC logged in and some one gets access to
 my files.
-![cs3](https://user-images.githubusercontent.com/124073549/233807682-7a1af87f-93bb-44f7-9b8f-d87f6c9f40d7.png)
+
 
