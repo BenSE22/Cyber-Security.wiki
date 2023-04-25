@@ -29,7 +29,8 @@ access is if they have my password and my
 finger print. This increases the difficulty.
 
 # File Password
-![cs3](https://user-images.githubusercontent.com/124073549/233807682-7a1af87f-93bb-44f7-9b8f-d87f6c9f40d7.png)
+![cs3](https://user-images.githubusercontent.com/124073549/234151733-03a4184b-a00f-45e1-a899-b9f224593fde.png)
+
 
 If for some reason an unwanted user
 got access to my computer, they would need a separate password to open the
