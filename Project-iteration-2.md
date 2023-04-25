@@ -14,5 +14,6 @@ I initialized the update and game over function to false. Prior it was inside th
 Having the online repository allowed me to have a centralized location to store code. It allowed me to have control measures such as roles which can limit what an individual does with my code. Git allows for changes in my code to be tracked and reviewed before being changed into my code. This prevents any malicious intent from happening.
 ## Network Security
 I am able to have access to my project from any device. I can feel secure when downloading it as there is little chance of malicious malware. My code is stored in a strong encrypted cloud where it is completely safe.  Unauthorized users are not allowed to get access to my code.
-##Accounting Issues
+
+## Accounting Issues
 There is a clear trail to who has accessed or modified the code.
