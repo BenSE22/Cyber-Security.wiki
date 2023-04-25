@@ -5,5 +5,6 @@ For this project there was a lack of documentation for the events that occurred.
 
 In the header file I changed the include statements to be outside the header guard. For defining constants I changed the  #define to const. Related constants were grouped into enums. The structure class for paddle was changed. More comments were added which improved readability.
 ## Main file changes 
+[Cyberpong.cpp](https://github.com/BenSE22/Cyber-Security/blob/main/Cyberpong.cpp)
  The duplicate declarations of Ball and Borders was removed .The Walls variable declaration was was removed .I renamed processInput() function to getInputDirection() for clarity. I moved the sf::Clock declaration and initializations to the beginning of the while loop .This insured that the timing would be correct I removed the game Over variable declaration since it's redundant. I changed the way that the update() function is. With he the walls, paddles, and ball I refractured a lot of the code since it was repeated. Allot of the function parameters were also replaces with const
 I initialized the update and game over function to false. Prior it was inside the if if statement. It makes it simpler and ensures that it will run 100 percent. There are functions that were not being used such as the render function, paddle and &userspecs parameter. These could be removed.
