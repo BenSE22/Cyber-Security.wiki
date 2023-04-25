@@ -25,8 +25,8 @@ https://github.com/BenSE22/Cyber-Security/issues/2
 
 https://github.com/BenSE22/Cyber-Security/issues/1
 #1 opened 2 days ago by [BenSE22](https://github.com/BenSE22/Cyber-Security/issues?q=is%3Aissue+is%3Aopen+author%3ABenSE22)
-
-#  Strengthened PC Password
+# Password Security issues addressed. 
+##  Strengthened PC Password
 
 ![cs1](https://user-images.githubusercontent.com/124073549/233807634-68dc33c3-9364-498b-9ef3-a0d85ec3bd4c.png)
 
@@ -43,7 +43,7 @@ taken were in order to increase the
 difficulty of someone getting access to my
 personal computer.
 
-# Added Biometric Authentication
+## Added Biometric Authentication
 
 ![cs3](https://user-images.githubusercontent.com/124073549/233807660-50cfcb5f-7e01-422a-aa3a-4e6bf11fc4a9.png)
 
@@ -55,7 +55,7 @@ makes it so the only way someone will have
 access is if they have my password and my
 finger print. This increases the difficulty.
 
-# File Password
+## File Password
 ![cs2](https://user-images.githubusercontent.com/124073549/234151786-06a37c1d-487f-428b-a4f1-ead3db5e9c86.png)
 
 
